@@ -163,9 +163,19 @@ let blobs = new Blob([frameBox.srcdoc],{type:"text/html"});
 let urls = URL.createObjectURL(blobs);
 blobsRES.href = urls;
 };
-
-let weburl = window.location.href; </script><style>#htmlBox,#jsBox,#cssBox,#log,#noteBox{
+let weburl = window.location.href; 
+</script>
+<style>
+  #htmlBox,#jsBox,#cssBox,#log,#noteBox{
 scrollbar-width:thin;
 scrollbar-color:#0f0f0f dimgray;
 font-size:1.5vh
-}</style>
+}
+
+#rname{
+outline:white;
+background-color:#212121;
+color:white;
+font-family:monospace
+}
+</style>
